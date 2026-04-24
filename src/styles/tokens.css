@@ -1,0 +1,80 @@
+:root {
+  --background: 210 20% 98%;
+  --foreground: 222 47% 11%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+
+  --primary: 222 47% 11%;
+  --primary-foreground: 210 40% 98%;
+
+  --secondary: 210 24% 94%;
+  --secondary-foreground: 222 47% 11%;
+
+  --muted: 210 24% 94%;
+  --muted-foreground: 215 16% 40%;
+
+  --accent: 199 35% 92%;
+  --accent-foreground: 222 47% 11%;
+
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 214 20% 88%;
+  --input: 214 20% 88%;
+  --ring: 215 20% 52%;
+
+  --radius: 0.875rem;
+}
+
+.dark {
+  --background: 222 47% 8%;
+  --foreground: 210 40% 96%;
+
+  --card: 222 34% 11%;
+  --card-foreground: 210 40% 96%;
+
+  --popover: 222 34% 11%;
+  --popover-foreground: 210 40% 96%;
+
+  --primary: 210 40% 96%;
+  --primary-foreground: 222 47% 11%;
+
+  --secondary: 217 33% 17%;
+  --secondary-foreground: 210 40% 96%;
+
+  --muted: 217 33% 17%;
+  --muted-foreground: 215 20% 70%;
+
+  --accent: 203 32% 18%;
+  --accent-foreground: 210 40% 96%;
+
+  --destructive: 0 63% 45%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 217 24% 20%;
+  --input: 217 24% 20%;
+  --ring: 212 22% 68%;
+}
+
+* {
+  scrollbar-width: thin;
+}
+
+body {
+  background-image:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.9), transparent 45%),
+    linear-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: auto, 32px 32px, 32px 32px;
+}
+
+.dark body {
+  background-image:
+    radial-gradient(circle at top, rgba(71, 85, 105, 0.15), transparent 40%),
+    linear-gradient(rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+}
